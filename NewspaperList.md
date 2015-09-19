@@ -12,4 +12,4 @@ If you want Newspapers for all states, initialise without a 'state' and then cal
 
 The get() method also accepts a 'state':
 
-    var l = Trove.NewspaperList().get('vic');
+    var l = Trove.NewspaperList().get({state: 'vic'});
