@@ -2,8 +2,8 @@
 
 ## Example
 
-    var terms = ;
-    var zones = ;
+    var search = new Trove.Search();
+
     search.query({
         terms: 'periwinkle',
         zones: [Trove.ZONE.BOOK],
