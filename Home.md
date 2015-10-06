@@ -1,6 +1,5 @@
 # Welcome to the trove-js wiki!
 
-## TODO
-* Complete Newspaper interface
-* Automated test
-* Document generation
+This library attempts to make accessing the NLA Trove API a bit easier.
+
+There is still much documentation to be completed, but most of the library is working.
