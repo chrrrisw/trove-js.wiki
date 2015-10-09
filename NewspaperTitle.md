@@ -9,7 +9,7 @@ This class holds information about each newspaper title available in digital for
     });
     my_title.get({id: 166});
 
-If the constructor is passed an id parameter, the request will be made immediately:
+If the constructor is passed an init parameter, the request will be made immediately:
 
     var my_title = new Trove.NewspaperTitle({
         init: 166,
