@@ -17,6 +17,12 @@ If you want Newspapers for all states, there is a Trove.STATES.ALL enumeration (
 
 If no state is specified on construction, use the get() method to retrieve the data from Trove.
 
+    function my_done_callback(the_list) {
+    };
+
+    function my_fail_callback(the_list) {
+    };
+
     var my_newspaper_list = new Trove.NewspaperList({
         done: my_done_callback,
         fail: my_fail_callback
