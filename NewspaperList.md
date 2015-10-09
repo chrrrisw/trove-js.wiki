@@ -1,6 +1,6 @@
 # NewspaperList
 
-Trove.NewspaperList is simply a container object for Trove.[[NewspaperTitle|NewspaperTitle]] objects.
+Trove.NewspaperList is simply a container class for Trove.[[NewspaperTitle|NewspaperTitle]] objects.
 
 If initialised with a 'state' a query will be made to the Trove server to pre-populate the list.
 
