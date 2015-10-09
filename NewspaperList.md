@@ -1,15 +1,26 @@
 # NewspaperList
 
-Trove.NewspaperList is simply a container object for Trove.Newspaper objects.
+Trove.NewspaperList is simply a container object for Trove.[[NewspaperTitle|NewspaperTitle]] objects.
 
 If initialised with a 'state' a query will be made to the Trove server to pre-populate the list.
 
-    var l = Trove.NewspaperList({state: 'act'});
+    var my_newspaper_list = new Trove.NewspaperList({
+        state: Trove.STATES.ACT,
+        done: function(nlist) {
+            for (var index in nlist.newspapers) {
+                console.log(nlist.newspapers[index].title);
+            }
+        }
+    });
 
-If you want Newspapers for all states, initialise without a 'state' and then call 'get'.
+If you want Newspapers for all states, there is a Trove.STATES.ALL enumeration (which is not the same as Trove.STATES.NATIONAL, which gets national newspaper titles).
 
-    var l = Trove.NewspaperList().get();
+If no state is specified on construction, use the get() method to retrieve the data from Trove.
 
-The get() method also accepts a 'state':
+    var my_newspaper_list = new Trove.NewspaperList({
+        done: my_done_callback,
+        fail: my_fail_callback
+    });
+    my_newspaper_list.get({state: Trove.STATES.VIC});
 
-    var l = Trove.NewspaperList().get({state: 'vic'});
+The _done_ and _fail_ callbacks can be specified either in the constructor options, or the get() options
