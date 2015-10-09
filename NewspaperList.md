@@ -23,4 +23,6 @@ If no state is specified on construction, use the get() method to retrieve the d
     });
     my_newspaper_list.get({state: Trove.STATES.VIC});
 
-The _done_ and _fail_ callbacks can be specified either in the constructor options, or the get() options
+The _done_ and _fail_ callbacks can be specified either in the constructor options, or the get() options.
+
+The list of [[NewspaperTitles|NewspaperTitle]] will be stored in the newspapers attribute.
