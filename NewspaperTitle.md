@@ -20,7 +20,18 @@ If the constructor is passed an id parameter, the request will be made immediate
 
 The _done_ and _fail_ callbacks can be specified in both the constructor options and the get() options.
 
-To get additional information on a title, specify an includes list (currently only supports Trove.INCLUDES.YEARS) and a data range (only valid if YEARS is included).
+To get additional information on a title, specify an includes list (currently only supports Trove.INCLUDES.YEARS) and a data range (only valid if YEARS is included):
 
-    my_title.get({});
+    my_title.get({
+        id: 166,
+        includes: [Trove.INCLUDES.YEARS]
+    });
+
+or:
+
+    my_title.get({
+        id: 166,
+        includes: [Trove.INCLUDES.YEARS],
+        range: '19250101-19251231'
+    });
 
