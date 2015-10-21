@@ -21,9 +21,12 @@ or
     }
 
     var my_article = new Trove.Article({
-        init: 66672502,
+        done: article_done
+    });
+
+    my_article.get({
+        id: identifier,
         reclevel: Trove.RECLEVEL.FULL,
         includes: [Trove.INCLUDES.TAGS, Trove.INCLUDES.COMMENTS],
-        done: article_done
     });
 ```
