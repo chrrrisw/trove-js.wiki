@@ -2,6 +2,7 @@
 
 Subclass of Trove.Work.
 
+```javascript
     var my_article = new Trove.Article({
         init: 66672502,
         reclevel: Trove.RECLEVEL.FULL,
@@ -10,3 +11,4 @@ Subclass of Trove.Work.
             console.log(JSON.stringify(returned, null, '\t'));
         }
     });
+```
