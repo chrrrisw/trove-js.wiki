@@ -50,4 +50,4 @@ You can also specify these on construction:
     });
 ```
 
-The _done_ and _fail_ callbacks can be set via the options on construction or on the get() method. If set with the _get()_ method after being set on construction, the new callbacks will be used from there on.
+The _done_ and _fail_ callbacks can be set via the options on construction or on the _get()_ method. If set with the _get()_ method after being set on construction, the new callbacks will be used from there on.
