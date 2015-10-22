@@ -38,7 +38,7 @@ You can also specify these on construction:
 
 ```javascript
 
-    function acticle_done (article) {
+    function article_done (article) {
         console.log(JSON.stringify(article, null, '\t'));
     }
 

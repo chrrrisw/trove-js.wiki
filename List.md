@@ -5,10 +5,10 @@ Trove.List is a class used to hold metadata on a list.
 It can be constructed with an _init_ argument to request the data immediately:
 
 ```javascript
-    var my_article = new Trove.List({
+    var my_list = new Trove.List({
         init: 25390,
-        done: function(article) {
-            console.log(JSON.stringify(article, null, '\t'));
+        done: function(list) {
+            console.log(JSON.stringify(list, null, '\t'));
         }
     });
 ```
@@ -16,19 +16,19 @@ It can be constructed with an _init_ argument to request the data immediately:
 or you can use the _get()_ method to request the data at some later time:
 
 ```javascript
-    var my_article = new Trove.List({
-        done: function(article) {
-            console.log(JSON.stringify(article, null, '\t'));
+    var my_list = new Trove.List({
+        done: function(list) {
+            console.log(JSON.stringify(list, null, '\t'));
         }
     });
 
-    my_article.get({id: 25390});
+    my_list.get({id: 25390});
 ```
 
 If you want to re-request data, perhaps with more included information, just call _get()_ again with the _includes_ and/or _reclevel_ options (the _id_ parameter is optional if specified earlier):
 
 ```javascript
-    my_article.get({
+    my_list.get({
         id: 25390,
         reclevel: Trove.RECLEVEL.FULL
     });
@@ -38,15 +38,15 @@ You can also specify these on construction:
 
 ```javascript
 
-    function acticle_done (article) {
-        console.log(JSON.stringify(article, null, '\t'));
+    function list_done (list) {
+        console.log(JSON.stringify(list, null, '\t'));
     }
 
-    var my_article = new Trove.List({
+    var my_list = new Trove.List({
         init: 25390,
         reclevel: Trove.RECLEVEL.FULL,
         includes: [Trove.INCLUDE.TAGS, Trove.INCLUDE.COMMENTS],
-        done: article_done
+        done: list_done
     });
 ```
 

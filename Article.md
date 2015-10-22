@@ -38,11 +38,11 @@ You can also specify these on construction:
 
 ```javascript
 
-    function acticle_done (article) {
+    function article_done (article) {
         console.log(JSON.stringify(article, null, '\t'));
     }
 
-    var my_article = new Trove.NewspaperArticle({
+    var my_article = new Trove.Article({
         init: 66672502,
         reclevel: Trove.RECLEVEL.FULL,
         includes: [Trove.INCLUDE.TAGS, Trove.INCLUDE.COMMENTS],

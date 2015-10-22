@@ -5,10 +5,10 @@ Trove.Book is a class used to hold metadata on a book. It is a subclass of Trove
 It can be constructed with an _init_ argument to request the data immediately:
 
 ```javascript
-    var my_article = new Trove.Book({
+    var my_book = new Trove.Book({
         init: 9920934,
-        done: function(article) {
-            console.log(JSON.stringify(article, null, '\t'));
+        done: function(book) {
+            console.log(JSON.stringify(book, null, '\t'));
         }
     });
 ```
@@ -16,19 +16,19 @@ It can be constructed with an _init_ argument to request the data immediately:
 or you can use the _get()_ method to request the data at some later time:
 
 ```javascript
-    var my_article = new Trove.Book({
-        done: function(article) {
-            console.log(JSON.stringify(article, null, '\t'));
+    var my_book = new Trove.Book({
+        done: function(book) {
+            console.log(JSON.stringify(book, null, '\t'));
         }
     });
 
-    my_article.get({id: 9920934});
+    my_book.get({id: 9920934});
 ```
 
 If you want to re-request data, perhaps with more included information, just call _get()_ again with the _includes_ and/or _reclevel_ options (the _id_ parameter is optional if specified earlier):
 
 ```javascript
-    my_article.get({
+    my_book.get({
         id: 9920934,
         reclevel: Trove.RECLEVEL.FULL
     });
@@ -38,15 +38,15 @@ You can also specify these on construction:
 
 ```javascript
 
-    function acticle_done (article) {
-        console.log(JSON.stringify(article, null, '\t'));
+    function book_done (book) {
+        console.log(JSON.stringify(book, null, '\t'));
     }
 
-    var my_article = new Trove.Book({
+    var my_book = new Trove.Book({
         init: 9920934,
         reclevel: Trove.RECLEVEL.FULL,
         includes: [Trove.INCLUDE.TAGS, Trove.INCLUDE.COMMENTS],
-        done: article_done
+        done: book_done
     });
 ```
 
