@@ -1,6 +1,6 @@
 # Trove.Person
 
-Trove.Person is a class used to hold digitised newspaper articles.
+Trove.Person is a class used to hold metadata on a person.
 
 It can be constructed with an _init_ argument to request the data immediately:
 

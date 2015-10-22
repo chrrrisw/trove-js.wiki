@@ -1,6 +1,6 @@
 # Trove.Music
 
-Trove.Music is a class used to hold digitised newspaper articles.
+Trove.Music is a class used to hold metadata on music or audio. It is a subclass of Trove.Work.
 
 It can be constructed with an _init_ argument to request the data immediately:
 

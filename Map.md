@@ -1,6 +1,6 @@
 # Trove.Map
 
-Trove.Map is a class used to hold digitised newspaper articles.
+Trove.Map is a class used to hold metadata on a map. It is a subclass of Trove.Work.
 
 It can be constructed with an _init_ argument to request the data immediately:
 

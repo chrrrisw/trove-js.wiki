@@ -1,6 +1,6 @@
 # Trove.Book
 
-Trove.Book is a class used to hold digitised newspaper articles.
+Trove.Book is a class used to hold metadata on a book. It is a subclass of Trove.Work.
 
 It can be constructed with an _init_ argument to request the data immediately:
 

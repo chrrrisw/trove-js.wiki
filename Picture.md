@@ -1,6 +1,6 @@
 # Trove.Picture
 
-Trove.Picture is a class used to hold digitised newspaper articles.
+Trove.Picture is a class used to hold metadata on a picture. It is a subclass of Trove.Work.
 
 It can be constructed with an _init_ argument to request the data immediately:
 

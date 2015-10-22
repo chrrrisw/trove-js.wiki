@@ -1,6 +1,6 @@
 # Trove.List
 
-Trove.List is a class used to hold digitised newspaper articles.
+Trove.List is a class used to hold metadata on a list.
 
 It can be constructed with an _init_ argument to request the data immediately:
 
