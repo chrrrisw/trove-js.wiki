@@ -6,13 +6,16 @@ There is still much documentation to be completed, but most of the library is wo
 
 Search functionality is through the [[Search|Search] class.
 
-Getting a list of Newspapers is through the [[NewspaperList|NewspaperList]] class.
+Getting a list of [[NewspaperTitles|NewspaperTitle]] is through the [[NewspaperList|NewspaperList]] class.
+
+Getting a list of all [[Contributors|Contributor]] is through the [[ContributorList|ContributorList]] class.
 
 Getting records for everything else is through the corresponding class
 
 * [[Article|Article]] for journal articles.
 * [[Book|Book]] for books.
 * [[Collection|Collection]] for collections.
+* [[Contributor|Contributor]] for contributors.
 * [[List|List]] for lists.
 * [[Map|Map]] for maps.
 * [[Music|Music]] for music.
